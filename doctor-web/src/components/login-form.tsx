@@ -3,6 +3,7 @@
 import type { FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
+import { BrandMark } from "./brand-mark";
 
 export function LoginForm({ hint }: { hint?: string }) {
   const router = useRouter();
@@ -49,8 +50,11 @@ export function LoginForm({ hint }: { hint?: string }) {
 
   return (
     <form className="auth-form" onSubmit={handleSubmit}>
-      <div className="eyebrow">Doctor Login</div>
-      <h1>登录医生管理后台</h1>
+      <BrandMark
+        eyebrow="Doctor Login"
+        title="登录医生管理后台"
+        subtitle="使用已经创建的医生账号登录。"
+      />
       <p className="auth-copy">
         使用已经创建的医生账号登录。若启用了演示数据，可使用
         <strong> doctor_demo / Demo123456 </strong>

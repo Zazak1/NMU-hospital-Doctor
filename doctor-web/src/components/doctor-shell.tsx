@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandMark } from "./brand-mark";
 import { LogoutButton } from "./logout-button";
 
 export function DoctorShell({
@@ -21,13 +22,13 @@ export function DoctorShell({
           gap: 18,
         }}
         >
-        <div>
-          <div className="eyebrow">Hospital Care</div>
-          <strong style={{ fontSize: 22 }}>医生管理后台</strong>
-          <p className="muted" style={{ marginTop: 8 }}>
-            {userName ? `当前登录：${userName}` : "当前未展示登录用户"}
-          </p>
-        </div>
+        <BrandMark
+          eyebrow="Hospital Care"
+          title="医生管理后台"
+          subtitle={userName ? `当前登录：${userName}` : "当前未展示登录用户"}
+          size={64}
+          compact
+        />
         <div className="shell-actions">
           <nav className="chip-row">
             <Link href="/" className="chip">

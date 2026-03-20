@@ -16,6 +16,11 @@ const mono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: "关怀管理台",
   description: "医生端患者随访与用药关怀后台",
+  icons: {
+    icon: "/brand-pill.svg",
+    shortcut: "/brand-pill.svg",
+    apple: "/brand-pill.svg",
+  },
 };
 
 export default function RootLayout({
