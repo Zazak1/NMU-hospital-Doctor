@@ -1,0 +1,46 @@
+openapi: 3.1.0
+info:
+  title: Hospital Care Platform API
+  version: 0.1.0
+servers:
+  - url: http://localhost:3001/api
+paths:
+  /auth/send-code:
+    post:
+      summary: Send an SMS code
+  /auth/login:
+    post:
+      summary: Login with phone number and code
+  /patients:
+    get:
+      summary: List patients visible to current user
+    post:
+      summary: Create a patient profile
+  /bindings/doctor-qr:
+    post:
+      summary: Bind a patient to a doctor by QR token
+  /medication-plans:
+    get:
+      summary: List medication plans
+    post:
+      summary: Create a medication plan
+  /dose-tasks:
+    get:
+      summary: List dose tasks
+  /dose-tasks/{id}/check-in:
+    post:
+      summary: Check in a medication dose
+  /follow-up-plans:
+    get:
+      summary: List follow-up plans
+    post:
+      summary: Create a follow-up plan
+  /im/token:
+    post:
+      summary: Issue a third-party IM token
+  /ai/medication-recognition:
+    post:
+      summary: Recognize medication from image metadata
+  /ai/daily-consult:
+    post:
+      summary: Ask the virtual AI doctor

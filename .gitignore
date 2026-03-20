@@ -1,0 +1,12 @@
+node_modules
+.pnpm-store
+.next
+doctor-web/node_modules
+doctor-web/.next
+packages/contracts/dist
+coverage
+dist
+.DS_Store
+.env
+.env.local
+.env.production.local

@@ -1,0 +1,11 @@
+{
+  "name": "nmu-hospital-doctor",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.23.0",
+  "scripts": {
+    "dev": "pnpm --filter @hospital/contracts build && pnpm --filter doctor-web dev",
+    "build": "pnpm --filter @hospital/contracts build && pnpm --filter doctor-web build",
+    "lint": "pnpm --filter doctor-web lint"
+  }
+}
